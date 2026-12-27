@@ -9,6 +9,6 @@ class JobPosting(BaseModel):
     url: HttpUrl
     posted_at: AwareDatetime
     company: str | None = None
-    yc_batch: str | None = None # YC batch is optional because some companies may not be YC-backed
+    yc_batch: str | None = None
     role: str | None = None
     source_domain: str | None = None
