@@ -1,4 +1,4 @@
-# scrapper-python
+# Web Scraper
 
 Scrapes [Hacker News Jobs](https://news.ycombinator.com/jobs) into typed Pydantic records.
 

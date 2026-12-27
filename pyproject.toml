@@ -1,5 +1,5 @@
 [project]
-name = "scrapper-python"
+name = "web-scraper"
 version = "0.1.0"
 description = "A polite scraper that turns Hacker News job listings into typed records"
 readme = "README.md"
