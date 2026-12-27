@@ -55,7 +55,9 @@ def parse_page(html: str, page_url: str) -> ParsedPage:
     return ParsedPage(postings, skipped, _next_url(soup, page_url))
 
 
-def _parse_row(row: Tag, page_url: str) -> JobPosting: # private function to parse a single job posting row
+def _parse_row(
+    row: Tag, page_url: str
+) -> JobPosting:  # private function to parse a single job posting row
     link = _required(row, ".titleline > a")
     details = row.find_next_sibling("tr")
     if details is None:
